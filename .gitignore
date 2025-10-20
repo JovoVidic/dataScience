@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtuelle Umgebung
+venv/
+
+# Eclipse PyDev / andere IDE-Dateien
+.settings/
+.project
+.pydevproject
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs (falls du z. B. mal mit VSCode oder PyCharm arbeitest)
+.vscode/
+.idea/
+
